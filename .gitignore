@@ -1,0 +1,5 @@
+bin/
+obj/
+TestResults/
+__pycache__/
+.claude/settings.local.json

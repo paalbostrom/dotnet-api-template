@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <RootNamespace>ApiTemplate.Api</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Features/Health/Health.csproj" />
+    <ProjectReference Include="../Platform/Platform.csproj" />
+  </ItemGroup>
+
+</Project>
